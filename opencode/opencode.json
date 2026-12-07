@@ -179,17 +179,17 @@
         "apiKey": "fake"
       },
       "models": {
-        "qwen3.6-27b-mtp": {
-          "name": "Qwen3.6 27B (MTP)",
+        "qwen4-35b-a3b": {
+          "name": "Qwen4 35B-A3B",
           "limit": {
-            "context": 216064,
+            "context": 262144,
             "output": 32000
           }
         },
         "qwen3.8-27b": {
           "name": "Qwen3.8 27B",
           "limit": {
-            "context": 262144,
+            "context": 131072,
             "output": 32000
           }
         },
@@ -224,17 +224,17 @@
         "apiKey": "fake"
       },
       "models": {
-        "qwen3.6-27b-mtp": {
-          "name": "Qwen3.6 27B (MTP, haikei)",
+        "qwen4-35b-a3b": {
+          "name": "Qwen4 35B-A3B (haikei)",
           "limit": {
-            "context": 216064,
+            "context": 262144,
             "output": 32000
           }
         },
         "qwen3.8-27b": {
           "name": "Qwen3.8 27B (haikei)",
           "limit": {
-            "context": 262144,
+            "context": 131072,
             "output": 32000
           }
         }
